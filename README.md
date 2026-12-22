@@ -42,6 +42,7 @@ project/
 └── logs/                                                     written by 01_targets, 02_allway
 ```
 ## How to run
+Keep the 4 notebooks and nets.py together in the main project folder. Run the notebooks from there, in order.
 
 **1. `00_download_data`**
 Downloads everything into `data/`:
