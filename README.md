@@ -15,24 +15,24 @@ project/
 │   ├── download_NSD.py             ← run by 00_download_data (subjects 1, 2, 5, 7)
 │   └── unzip_NSD.py                ← run by 00_download_data
 │
-├── data/                           (not included: NSD terms, ~10 GB)
-│   ├── nsd/{train,val,test}/       made by 00_download_data
-│   │   └── sampleXXXX.jpg              image
-│   │       sampleXXXX.coco73k.npy      NSD id
-│   │       sampleXXXX.nsdgeneral.npy   voxels (3 viewings)
-│   ├── raw/                        made by 00_download_data
+├── data/                           
+│   ├── nsd/{train,val,test}/                                 made by 00_download_data
+│   │   └── sampleXXXX.jpg                                    image
+│   │       sampleXXXX.coco73k.npy                            NSD id
+│   │       sampleXXXX.nsdgeneral.npy                         voxels (3 viewings)
+│   ├── raw/                                                  made by 00_download_data
 │   │   ├── coco/annotations/instances_{train,val}2017.json
-│   │   └── nsd_to_coco/nsd_stim_info_merged.csv    NSD id → COCO id
-│   └── derived/subjXX/             made by 01_targets, read by 02_allway
-│       ├── {split}.npz                 NSD ids + voxels
-│       ├── maps/{split}_{map}.npy      feature maps
-│       └── contours/                   PiDiNet (subject 1 only)
+│   │   └── nsd_to_coco/nsd_stim_info_merged.csv              NSD id → COCO id
+│   └── derived/subjXX/                                       made by 01_targets, read by 02_allway
+│       ├── {split}.npz                                       NSD ids + voxels
+│       ├── maps/{split}_{map}.npy                            feature maps
+│       └── contours/                                         PiDiNet (subject 1 only)
 │
-├── results/                        made by 02_allway, read by 03_results
-│   ├── results.csv                 val + test scores
-│   ├── sweep.csv                   CNN tuning grid
-│   ├── bootstrap_test.csv          ensemble vs ridge
-│   └── tables/*.tex                made by 03_results
+├── results/                                                  made by 02_allway, read by 03_results
+│   ├── results.csv                                           val + test scores
+│   ├── sweep.csv                                             CNN tuning grid
+│   ├── bootstrap_test.csv                                    ensemble vs ridge
+│   └── tables/*.tex                                          made by 03_results
 │
-└── logs/                           written by 01_targets, 02_allway
+└── logs/                                                     written by 01_targets, 02_allway
 ```
