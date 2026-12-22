@@ -4,16 +4,16 @@ project/
 ├── 01_targets.ipynb                (in this repo)
 ├── 02_allway.ipynb                 (in this repo)
 ├── 03_results.ipynb                (in this repo)
-├── nets.py                         (in this repo)  ← imported by 02_allway
+├── nets.py                         (in this repo)   imported by 02_allway
 │
-├── lord/                           (not included: LoRD + lab scripts)
-│   ├── targets.py                  ← used by 01_targets, 02_allway
-│   ├── features.py                 ← used by 01_targets
-│   ├── classes.py                  ← used by 01_targets
-│   ├── ridge.py                    ← used by 02_allway
-│   ├── download.py                 ← run by 00_download_data (COCO)
-│   ├── download_NSD.py             ← run by 00_download_data (subjects 1, 2, 5, 7)
-│   └── unzip_NSD.py                ← run by 00_download_data
+├── lord/                            (not included: LoRD lab scripts)
+│   ├── targets.py                    used by 01_targets, 02_allway
+│   ├── features.py                   used by 01_targets
+│   ├── classes.py                    used by 01_targets
+│   ├── ridge.py                      used by 02_allway
+│   ├── download.py                   run by 00_download_data (COCO)
+│   ├── download_NSD.py               run by 00_download_data (subjects 1, 2, 5, 7)
+│   └── unzip_NSD.py                  run by 00_download_data
 │
 ├── data/                           
 │   ├── nsd/{train,val,test}/                                 made by 00_download_data
